@@ -1,0 +1,180 @@
+# 20 Pro CSS Tricks Every Developer Should Know 🚀
+
+*(Reel me dikhaye gaye 3 tricks + 17 bonus pro CSS hacks!)*
+
+---
+
+### 1. Responsive Text (No Media Queries)
+```css
+h1 {
+  font-size: clamp(1.5rem, 5vw, 4rem);
+}
+```
+
+### 2. Center Any Div in 2 Lines
+```css
+.container {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+```
+
+### 3. Apple-Style Glassmorphism Card + 16:9 Ratio
+```css
+.glass-card {
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  background: rgba(255, 255, 255, 0.1);
+  aspect-ratio: 16 / 9;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+}
+```
+
+### 4. Responsive Grid Without Media Queries
+```css
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+```
+
+### 5. Smooth Scrolling
+```css
+html {
+  scroll-behavior: smooth;
+}
+```
+
+### 6. Gradient Text Effect
+```css
+.gradient-text {
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+```
+
+### 7. Custom Text Selection Highlight Color
+```css
+::selection {
+  background: #38bdf8;
+  color: #090b10;
+}
+```
+
+### 8. Single-Line Text Truncate (`...`)
+```css
+.truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+```
+
+### 9. Multi-Line Text Limit (Max 3 Lines `...`)
+```css
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+```
+
+### 10. Crisp Images Without Stretching
+```css
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+```
+
+### 11. Real Shadow for Transparent PNGs
+```css
+.png-logo {
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.45));
+}
+```
+
+### 12. Change Checkbox & Radio Color in 1 Line
+```css
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: #10b981;
+}
+```
+
+### 13. Mobile-Safe Fullscreen Height (`100dvh`)
+```css
+.hero {
+  min-height: 100dvh;
+}
+```
+
+### 14. Sticky Navbar
+```css
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+```
+
+### 15. Prevent Layout Shift from Scrollbar
+```css
+html {
+  scrollbar-gutter: stable;
+}
+```
+
+### 16. Smooth Hover Card Zoom
+```css
+.card {
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+```
+
+### 17. Disable Text Selection on Buttons/UI
+```css
+button {
+  user-select: none;
+}
+```
+
+### 18. 1-Line Instant Dark Mode
+```css
+html.dark {
+  filter: invert(1) hue-rotate(180deg);
+}
+html.dark img,
+html.dark video {
+  filter: invert(1) hue-rotate(180deg);
+}
+```
+
+### 19. Remove Arrows from `<input type="number">`
+```css
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+```
+
+### 20. Clean Custom Scrollbar
+```css
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #38bdf8;
+  border-radius: 999px;
+}
+```
